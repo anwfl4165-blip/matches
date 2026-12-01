@@ -6,12 +6,12 @@
     "date": "2026-12-01",
     "datetime": "2026-12-01 23:00:00",
     "kickoff_utc": "2026-12-01T20:00:00.000Z",
-    "updated_at": "2026-12-01T06:45:13Z",
-    "home_score": null,
-    "away_score": null,
-    "result": null,
-    "status": "Scheduled",
-    "minute": null,
+    "updated_at": "2026-12-01T20:12:48Z",
+    "home_score": 0,
+    "away_score": 0,
+    "result": 0,
+    "status": "LIVE",
+    "minute": "12'",
     "stage": "",
     "league_id": 24,
     "league_name": "Premier League",
@@ -27,6 +27,6 @@
     "away_geo": "",
     "penalty_home": null,
     "penalty_away": null,
-    "winner": null
+    "winner": "draw"
   }
 ]
