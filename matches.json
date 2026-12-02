@@ -6,12 +6,12 @@
     "date": "2026-12-02",
     "datetime": "2026-12-02 21:00:00",
     "kickoff_utc": "2026-12-02T18:00:00.000Z",
-    "updated_at": "2026-12-02T01:01:00Z",
-    "home_score": null,
-    "away_score": null,
-    "result": null,
-    "status": "Scheduled",
-    "minute": null,
+    "updated_at": "2026-12-02T18:12:46Z",
+    "home_score": 0,
+    "away_score": 0,
+    "result": 0,
+    "status": "LIVE",
+    "minute": "11'",
     "stage": "",
     "league_id": 1,
     "league_name": "Spanish La Liga",
@@ -27,7 +27,7 @@
     "away_geo": "",
     "penalty_home": null,
     "penalty_away": null,
-    "winner": null
+    "winner": "draw"
   },
   {
     "id": 18787030,
