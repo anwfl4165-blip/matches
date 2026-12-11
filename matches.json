@@ -6,12 +6,12 @@
     "date": "2026-12-11",
     "datetime": "2026-12-11 14:40:00",
     "kickoff_utc": "2026-12-11T11:40:00.000Z",
-    "updated_at": "2026-12-11T12:13:25Z",
+    "updated_at": "2026-12-11T13:11:48Z",
     "home_score": 1,
-    "away_score": 0,
-    "result": 1,
+    "away_score": 1,
+    "result": 0,
     "status": "LIVE",
-    "minute": "33'",
+    "minute": "72'",
     "stage": "",
     "league_id": 87,
     "league_name": "Saudi Arabian League",
@@ -27,7 +27,7 @@
     "away_geo": "",
     "penalty_home": null,
     "penalty_away": null,
-    "winner": "home"
+    "winner": "draw"
   },
   {
     "id": 18597910,
