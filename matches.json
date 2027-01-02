@@ -6,12 +6,12 @@
     "date": "2027-01-02",
     "datetime": "2027-01-02 14:30:00",
     "kickoff_utc": "2027-01-02T11:30:00.000Z",
-    "updated_at": "2027-01-02T01:00:56Z",
-    "home_score": null,
-    "away_score": null,
-    "result": null,
-    "status": "Scheduled",
-    "minute": null,
+    "updated_at": "2027-01-02T12:13:17Z",
+    "home_score": 1,
+    "away_score": 1,
+    "result": 0,
+    "status": "LIVE",
+    "minute": "42'",
     "stage": "",
     "league_id": 3,
     "league_name": "Italian Serie A",
@@ -30,7 +30,7 @@
     "away_geo": "",
     "penalty_home": null,
     "penalty_away": null,
-    "winner": null
+    "winner": "draw"
   },
   {
     "id": 19626336,
